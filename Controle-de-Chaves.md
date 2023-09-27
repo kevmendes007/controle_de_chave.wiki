@@ -1,0 +1,2 @@
+# Introdução
+O Instituto Federal do Piauí, Campus Angical, enfrenta um problema com a distribuição de chaves dos laboratórios e salas específicas. Com a chegada dos monitores, a dinâmica de entrega e recebimento das chaves sofreu uma considerável melhora, já que agora o monitor fica responsável pelas chaves. Sendo assim, o professor ou aluno que tenha interesse em fazer uso de algum laboratório agora fala com o monitor, e o mesmo disponibiliza as chaves, mas ainda é necessária alguma autorização.
