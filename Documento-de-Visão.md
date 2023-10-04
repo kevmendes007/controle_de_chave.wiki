@@ -17,18 +17,19 @@ Este documento fornece informações detalhadas sobre o software que está sendo
 # 2.Posição
 ## 2.1 Oportunidade de Negócios
 ## 2.2 Introdução do Problema
-|O problema seria|#|
+|Perguntas|Respostas
 |----------------|-|
-|que afeta|#|
-|cujo impacto é|#|
-|uma boa solução seria|#|
+|O problema seria|dificuldade de controlar/monitorar entrega das chaves dos setores|
+|que afeta|servidores e alunos|
+|cujo impacto é|atrasar aulas, não ter limpeza dos ambientes, não saber com quem está a chave, trocas de fechadura|
+|uma boa solução seria|uma aplicação web/mobile para cadastro das chaves e dos responsáveis|
 
 ## 2.3 Introdução de posição do produto
-|Para|#|
+|Para|o corpo docente e responsáveis|
 |-----|-----------|
-|o(a)|#|
-|que|#|
-|diferente do|#|
-|nosso produto|#|
+|o(a)|key monitoring é uma aplicação web|
+|que|necessitam de uma ferramenta para o controle de gerenciamento das chaves para laboratórios e salas específicas|
+|diferente do|método tradicional feito manualmente|
+|nosso produto|é um alternativa gratuita, funcional e segura para o problema existente|
 
 
