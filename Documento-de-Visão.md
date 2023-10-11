@@ -32,4 +32,25 @@ Este documento fornece informações detalhadas sobre o software que está sendo
 |diferente do|método tradicional feito manualmente|
 |nosso produto|é um alternativa gratuita, funcional e segura para o problema existente|
 
+# 3 Descrições da parte interessada e do usuário
+## 3.1 Resumo da parte interessada
+|Nome|Descrição|Responsabilidade|
+|----|---------|----------------|
+|Equipe de desenvolvimento: JG & KI compane|Estudantes da matéria APdS no IFPI campus Angical do Piauí|Desenvolver o software|
+|Equipe de gestão do projeto: JG & KI compane|Estudantes da matéria APdS no IFPI campus Angical do Piauí|Gerir processo de desenvolvimento do software|
+|Clientes: IFPI - Campus Angical do Piauí|Estudantes, servidores, professores e coordenadores|Informar dados dos usuários (alunos e professores)|
+
+## 3.2 Principais necessidades da parte interessada
+|Necessidade|Prioridade|Interesses|Solução atual|Solução proposta|
+|-----------|----------|----------|-------------|----------------|
+|Gerir as chaves|Alta necessidade|Visa cuidar da entrada e saída dos alunos nos ambientes de responsabilidade da instituição|Visa cuidar da entrada e saída dos alunos nos ambientes de responsabilidade da instituição|Visa cuidar da entrada e saída dos alunos nos ambientes de responsabilidade da instituição|
+
+
+
+
+# 4 Visão geral do produto
+## 4.1. Perspectiva do produto
+O produto (software) irá desenvolver o desempenho do sistema atual (manual) de controle da distribuição das chaves, informatizando os dados, tendo um controle mais preciso de quem está e quando está com a chave.
+
+
 
