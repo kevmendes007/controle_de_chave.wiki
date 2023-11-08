@@ -15,7 +15,7 @@ O software, a ser implementado, deve monitorar a distribuição das chaves de ac
 |Ator|Descrição|
 |----|---------|
 |ADM|Mantem os dados das chaves|
-|Coordenador|Autoriza o recibo e transferencia e faz o cadastro de posse|
+|Coordenador|Autoriza o recibo e transferência e faz o cadastro de posse|
 |Professor|Faz o cadastro de posse|
 |Usuário|Confirma o recibo e a devolução da chave|
 |Segurança|Faz o Cadastro do recibo e a retirada|
