@@ -19,9 +19,15 @@ O software, a ser implementado, deve monitorar a distribuição das chaves de ac
 |Professor|Faz o cadastro de posse|
 |Usuário|Confirma o recibo e a devolução da chave|
 |Segurança|Faz o Cadastro do recibo e a retirada|
+
 ## 2.2 Descrições de Casos de Uso
 |Caso de Uso|Descrição|
 |-----------|---------|
+|UC01 - Cadastrar posse |Registrar a posse de chave à um aluno |
+|UC02 - Retirar posse |Retirar posse da chave de um usuário |
+|UC03 - Autorizar |Autorizar que um usuário tenha acesso à posse |
+|UC04 - Manter chave |Criar, alterar e remover uma chave no sistema |
+|UC05 - Notificação |Notificar o usuário do cadastro da posse e remoção dela |
 
 # 3. Visão Lógica
 ## 3.1 Classe
