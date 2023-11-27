@@ -9,7 +9,7 @@ A direção juntamente com os professores do curso técnico de Informática busc
 O software, a ser implementado, deve monitorar a distribuição das chaves de acesso aos laboratórios e salas específicas aos cuidados dos chamados Monitores, tendo em vista que os mesmos passarão a possuir a responsabilidade pela chave.
 
 # 2. Visão dos casos de uso
-# ![image](https://github.com/kevmendes007/controle_de_chave/assets/125196324/d7a32b44-a7f9-42d4-9b2a-fdb01b695242)
+# ![image](https://github.com/kevmendes007/controle_de_chave/blob/main/diagramas/unnamed.jpg)
 
 ## 2.1 Atores de casos de uso
 |Ator|Descrição|
