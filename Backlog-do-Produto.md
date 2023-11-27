@@ -12,7 +12,7 @@
 ## Realease 01 - distribuição das chaves
 
 ### Histórias
-* us01 - monitorar entrega das chaves 
-* us02 - registrar alunos 
-* us03 - acessar as chaves
-* us04 - acessar espaços e entregar as chaves para um outro aluno 
+* US01 - Monitorar entrega das chaves 
+* US02 - Registrar alunos 
+* US03 - Acessar as chaves
+* US04 - Acessar espaços e entregar as chaves para um outro aluno 
