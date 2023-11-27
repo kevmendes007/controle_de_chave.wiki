@@ -11,7 +11,7 @@ O software, a ser implementado, deve monitorar a distribuição das chaves de ac
 # 2 Visão dos casos de uso
 # ![image](https://github.com/kevmendes007/controle_de_chave/assets/125196324/d7a32b44-a7f9-42d4-9b2a-fdb01b695242)
 
-##2.1 Atores de casos de uso
+## 2.1 Atores de casos de uso
 |Ator|Descrição|
 |----|---------|
 |ADM|Mantem os dados das chaves|
@@ -19,4 +19,11 @@ O software, a ser implementado, deve monitorar a distribuição das chaves de ac
 |Professor|Faz o cadastro de posse|
 |Usuário|Confirma o recibo e a devolução da chave|
 |Segurança|Faz o Cadastro do recibo e a retirada|
-##2.2
+## 2.2 Descrições de Casos de Uso
+|Caso de Uso|Descrição|
+|-----------|---------|
+
+# 3. Visão Lógica
+## 3.1 Classe
+# ![image]
+(file:///C:/Users/kevin/Downloads/diagrama.drawio)
