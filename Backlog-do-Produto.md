@@ -7,7 +7,7 @@
 |US03|Eu como terceirizado, pretendo ter acesso as chaves em meus horários de trabalho para que possa ter acesso aos espaços e desempenhar meu papel no campus|
 |US04 |Eu como aluno, pretendo ter acesso aos espaços cedido pelo professor sem precisar correr atrás de uma documentação física|  
 
-# Planejamento da realease
+# Planejamento da Realease
 
 ## Realease 01 - distribuição das chaves
 
