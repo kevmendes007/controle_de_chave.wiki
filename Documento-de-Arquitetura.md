@@ -26,4 +26,4 @@ O software, a ser implementado, deve monitorar a distribuição das chaves de ac
 # 3. Visão Lógica
 ## 3.1 Classe
 # ![image]
-(file:///C:/Users/kevin/Downloads/diagrama.drawio)
+(https://github.com/kevmendes007/controle_de_chave/blob/main/diagramas/diagrama.jpg?raw=true)
