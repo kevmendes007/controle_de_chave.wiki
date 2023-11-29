@@ -40,8 +40,49 @@ O software, a ser implementado, deve monitorar a distribuição das chaves de ac
 ![](https://github.com/kevmendes007/controle_de_chave/blob/main/cartao%20crc.png)
 
 ## 3.2.2 Lógica das Responsabilidades
-**Classe:** Posse
-
+**Classe:** Posse  
 **Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave para um usuário.
+* Criar um objeto usuário com os dados repassados.
+* Criar um objeto chave com os dados repassados.
+* Verificar se o usuário existe.
+* Verificar se a chave existe.
+* Verificar se a chave está disponível.
+* Verificar autorização do usuário para posse da chave.
+
+**Responsabilidade:** emAberto - Listar todas as chaves em aberto
+
+* Verificar se as posses sem data de devolução.
+* Retornar a lista de posses em aberto.
+* Retornar dados do usuário.
+* Retornar dados da chave.
+
+**Responsabilidade:** Retirar - Remover posse de usuário
+
+* Verificar dados do usuário em posse da chave.
+* Remover posse da chave.
+* Notificar o usuário.
+
+**Responsabilidade:** Notificar - Notificar o usuário.
+
+* Verificar dados do usuário em posse da chave.
+* Notificar usuário em posse da chave.
+* Retornar dados do usuário.
+* Retornar dados da chave.
+
+**Responsabilidade:** Transferir - Transferir a posse da chave.
+
+* Verificar dados do usuário em posse da chave.
+* Verificar dados da chave.
+* Notificar usuário em posse da chave.
+* Retornar dados do usuário.
+* Retornar dados da chave.
+
+
+**Responsabilidade:** Pesquisar - Pesquisar a posse de chave.
+
+* Verificar dados do usuário em posse da chave.
+* Retornar dados do usuário.
+* Retornar dados da chave.
+
 
 
