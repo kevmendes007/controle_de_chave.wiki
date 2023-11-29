@@ -30,5 +30,10 @@ O software, a ser implementado, deve monitorar a distribuição das chaves de ac
 |UC05 - Notificação |Notificar o usuário do cadastro da posse e remoção dela |
 
 # 3. Visão Lógica
-## 3.1 Classe
+## 3.1 Classes
 ![](https://github.com/kevmendes007/controle_de_chave/blob/main/diagramas/diagrama.jpg?raw=true)
+
+## 3.2 Colaboração entre as Classes
+
+
+
