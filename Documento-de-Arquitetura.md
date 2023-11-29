@@ -37,7 +37,7 @@ O software, a ser implementado, deve monitorar a distribuição das chaves de ac
 * O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 
 ## 3.2.1 Cartão CRC
-![](https://github.com/kevmendes007/controle_de_chave/blob/main/Captura%20de%20Tela%20(53).png)
+![](https://github.com/kevmendes007/controle_de_chave/blob/main/cartao%20crc.png)
 
 ## 3.2.2 Lógica das Responsabilidades
 **Classe:** Posse
